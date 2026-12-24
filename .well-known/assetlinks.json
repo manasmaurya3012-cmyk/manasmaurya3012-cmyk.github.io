@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.manasmaurya3012_cmyk.twa",
+      "sha256_cert_fingerprints": [
+        "38:6E:9D:1E:88:4A:39:D7:7A:B1:48:31:BA:F6:44:52:9B:40:13:0D:D4:4A:69:EB:3A:F2:BE:6E:2C:5E:28:28"
+      ]
+    }
+  }
+]
